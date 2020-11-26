@@ -8,7 +8,9 @@ We are a digital marketing agency who specializes in: landing page architecture,
 
 # Who Is Jeremy Mcgilvrey
 
-Jeremy McGilvrey is a Harvard-educated No. 1 bestselling author. He has been featured in virtually every major publication across the globe. Jeremy helps business owners take their companies from brick-and-mortar to click-and-order by leveraging the massive power of the Internet. ![Jeremy mcgilvrey](https://i.pinimg.com/236x/2f/48/7a/2f487a1a325cfc893473e067fe01268b--self-confidence-tips-making-a-difference.jpg)
+Jeremy McGilvrey is a Harvard-educated No. 1 bestselling author. He has been featured in virtually every major publication across the globe. Jeremy helps business owners take their companies from brick-and-mortar to click-and-order by leveraging the massive power of the Internet.
+
+![Jeremy mcgilvrey](https://i.pinimg.com/236x/2f/48/7a/2f487a1a325cfc893473e067fe01268b--self-confidence-tips-making-a-difference.jpg)
 
 Jeremy is widely known as one of the most influential entrepreneurs in the Internet Marketing industry, and for a good reason. Utilizing sales funnels, behavioral-based email marketing, and innovative traffic strategies – the uncommon results he’s been able to create for himself and his clients has caught the attention of mainstream media.
 
@@ -17,7 +19,12 @@ Jeremy is widely known as one of the most influential entrepreneurs in the Inter
 My team of experts is equipped with the knowledge and experience needed to get the job done right the first time, and is poised to deliver a narrow range of services, detailed below.
 
 ### Landing Page Design 👍 
-### Sales Funnel Strategy
-### Email Marketing Strategy
+My team and I embrace modern methodology to gather key information on user behavior to turn your landing page into a well-oiled revenue generator. Through our process of formulating hypotheses, testing, and meticulous analysis, we always develop our strategy with data.
 
-Contact 
+### Sales Funnel Strategy
+We try to keep everything super-simple, especially when we’re developing tightly engineered sales funnels. Our innovative and unique process will ensure your sales funnel passionately communicates your message and launches in the most timely and cost-efficient manner humanly possible.
+
+### Email Marketing Strategy
+Want your email marketing campaign to bring in results via conversions? Every detail must be crafted to perfection. Your target audience will respond to the right cues when they are structured properly. Don’t waste time and money on an email marketing campaign that is not behavioral-based.
+
+[Jeremy Mcgilvrey](https://www.jeremymcgilvrey.com/)
